@@ -4,6 +4,8 @@
 
 NeoLottie is in development. The first release will be published here.
 
+> **LottieFlex is launching soon.** The website and the editor open at launch.
+
 | Platform | Repository |
 |---|---|
 | Web | [lottieflex/neolottie-web](https://github.com/lottieflex/neolottie-web) — npm `@lottieflex/neolottie` |
