@@ -5,6 +5,8 @@
 NeoLottie is in development. The first release will be published here.
 
 > **LottieFlex is launching soon.** The website and the editor open at launch.
+>
+> **[Get early access →](https://lottieflex.com/)** Leave your email and we'll send you an invitation.
 
 | Platform | Repository |
 |---|---|
